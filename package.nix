@@ -6,13 +6,13 @@
 }:
 
 let
-  version = "0.9.7";
+  version = "0.9.8";
 
   # Platform-specific source URLs and hashes
   sources = {
     "x86_64-linux" = {
       url = "https://cli.coderabbit.ai/releases/${version}/coderabbit-linux-x64.zip";
-      sha256 = "0p4wnn53325kpvcgbgbcpd61bwxi7af55gdgwzkbvgwqdcdxi0hk";
+      sha256 = "11b8wrkd3zrdc69rldr7ick7s1ks6ch3wbq0zjggl9kxhbmjdmrm";
     };
     "aarch64-linux" = {
       url = "https://cli.coderabbit.ai/releases/${version}/coderabbit-linux-arm64.zip";
